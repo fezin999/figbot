@@ -61,17 +61,7 @@ No browser automation, no third-party sticker APIs, no cloud backend, and no acc
 - **FFmpeg** (with `libwebp_anim`) and **FFprobe** — optional, required for animated stickers (`!fig gif`)
 - **Python 3** (with `venv`) and **`curl`** — optional, required only for `figbot setup background-removal`
 
-### Option 1: Install from npm (once published)
-
-```bash
-npm install -g figbot
-figbot doctor
-figbot
-```
-
-> If global `npm install -g` fails with `EACCES`, avoid `sudo`. Configure a user-owned prefix instead — see [docs/troubleshooting.md](docs/troubleshooting.md).
-
-### Option 2: Install from GitHub source
+### Option 1: Install from GitHub source
 
 ```bash
 git clone https://github.com/fezin999/figbot.git
@@ -83,7 +73,9 @@ figbot doctor
 figbot
 ```
 
-### Option 3: Linux user installer (Arch Linux and compatible distros)
+> If `npm link` fails with `EACCES`, avoid `sudo`. Configure a user-owned npm prefix instead — see [docs/troubleshooting.md](docs/troubleshooting.md).
+
+### Option 2: Linux user installer (Arch Linux and compatible distros)
 
 Installs an isolated runtime in `~/.local/lib/figbot/` and a launcher in `~/.local/bin/figbot` without modifying shell profiles or requiring `sudo`:
 

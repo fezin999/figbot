@@ -61,17 +61,7 @@ Sem navegador, sem APIs externas de mídia, sem servidor remoto e sem acesso a c
 - **FFmpeg** (com `libwebp_anim`) e **FFprobe** — opcionais, necessários para figurinhas animadas (`!fig gif`)
 - **Python 3** (com `venv`) e **`curl`** — opcionais, necessários apenas para `figbot setup background-removal`
 
-### Opção 1: Instalar via npm (quando publicado)
-
-```bash
-npm install -g figbot
-figbot doctor
-figbot
-```
-
-> Se `npm install -g` falhar com erro `EACCES`, não use `sudo`. Configure um prefixo global do seu usuário — consulte [troubleshooting.md](troubleshooting.md).
-
-### Opção 2: Instalar a partir do GitHub
+### Opção 1: Instalar a partir do GitHub
 
 ```bash
 git clone https://github.com/fezin999/figbot.git
@@ -83,7 +73,9 @@ figbot doctor
 figbot
 ```
 
-### Opção 3: Instalador de usuário para Linux (Arch Linux e distribuições compatíveis)
+> Se `npm link` falhar com erro `EACCES`, não use `sudo`. Configure um prefixo global do seu usuário — consulte [troubleshooting.md](troubleshooting.md).
+
+### Opção 2: Instalador de usuário para Linux (Arch Linux e distribuições compatíveis)
 
 Instala um runtime isolado em `~/.local/lib/figbot/` e o lançador em `~/.local/bin/figbot`, sem alterar arquivos de shell e sem exigir `sudo`:
 
