@@ -1,0 +1,85 @@
+name: Bug Report
+description: Report a reproducible bug in FigBot.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Privacy & Security Notice:** Never attach `session.json`, credentials, QR codes, phone numbers, JIDs/LIDs, or private chat messages. Always sanitize logs and command outputs before posting.
+
+  - type: input
+    id: version
+    attributes:
+      label: FigBot version
+      description: Output of `figbot --version`
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: Linux distribution and version (or other OS)
+      placeholder: "Arch Linux / Ubuntu 24.04 / Fedora 41"
+    validations:
+      required: true
+
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      description: Output of `node -v`
+      placeholder: "v24.x.x"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+      description: What actually happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Clear steps to reproduce the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs
+      description: Paste relevant output from `figbot logs` or terminal output (with any private details removed).
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Diagnostic output
+      description: Output of `figbot doctor` (verify no private paths or identifiers remain).
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Security confirmation
+      options:
+        - label: I confirm this report contains no credentials, session files, QR codes, phone numbers, or private conversations.
+          required: true

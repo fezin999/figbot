@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/fezin999/figbot/blob/main/SECURITY.md
+    about: Please review SECURITY.md before reporting security issues. Do not disclose vulnerabilities or credentials in public issues.

@@ -1,0 +1,39 @@
+# Dependencies
+/node_modules/
+
+# Build and packaging artifacts
+/dist/
+/coverage/
+/figbot-runtime/
+*.tgz
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+.tmp/
+tmp/
+
+# Secrets, environment, and WhatsApp session data
+.env
+.env.*
+!.env.example
+/session/
+session.json
+creds.json
+auth_info*/
+*.key
+*.pem
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local AI agent artifacts
+.claude/
+.codex/
+.gemini/
+.antigravity/

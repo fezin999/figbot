@@ -1,0 +1,71 @@
+{
+  "name": "figbot",
+  "version": "1.0.0",
+  "description": "A local-first WhatsApp sticker bot with a terminal UI. Create stickers directly from your self-chat, without external media processing services.",
+  "license": "MIT",
+  "author": "fezin999",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fezin999/figbot.git"
+  },
+  "homepage": "https://github.com/fezin999/figbot#readme",
+  "bugs": {
+    "url": "https://github.com/fezin999/figbot/issues"
+  },
+  "keywords": [
+    "whatsapp",
+    "whatsapp-bot",
+    "stickers",
+    "sticker-maker",
+    "cli",
+    "tui",
+    "typescript",
+    "baileys",
+    "webp",
+    "local-first"
+  ],
+  "type": "module",
+  "bin": {
+    "figbot": "dist/main.js"
+  },
+  "files": [
+    "dist/**/*.js",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "npm run build && node dist/main.js",
+    "build": "tsc -p tsconfig.build.json && node -e \"import('node:fs').then((fs)=>fs.chmodSync('dist/main.js',0o755))\"",
+    "prepack": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "format": "prettier --write src tests",
+    "format:check": "prettier --check src tests",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.2",
+    "ink": "8.0.0",
+    "pino": "10.4.0",
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.19.5",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "19.3.4",
+    "@typescript-eslint/parser": "8.76.0",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

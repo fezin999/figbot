@@ -1,0 +1,40 @@
+name: Feature Request
+description: Propose an improvement or new capability within FigBot's scope.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        FigBot is strictly a local-first, personal WhatsApp self-chat sticker bot. Proposals involving mass messaging, third-party/group automation, external media APIs, telemetry, or platform-restriction evasion are out of scope.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What limitation or workflow friction would this solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Desired behavior
+      description: Describe how you expect the feature to behave.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Have you considered alternative approaches or workarounds?
+    validations:
+      required: false
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Potential impact
+      description: Any implications for security, privacy, portability, dependencies, or existing CLI/TUI behavior?
+    validations:
+      required: false

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-label="FigBot wordmark">
+  <rect x="2" y="2" width="356" height="92" rx="16" fill="#111111" stroke="#27272A" stroke-width="2" />
+  <g transform="translate(20, 14) scale(0.53125)">
+    <path
+      d="M28 12 H100 A16 16 0 0 1 116 28 V82 L82 116 H28 A16 16 0 0 1 12 100 V28 A16 16 0 0 1 28 12 Z"
+      fill="#111111"
+      stroke="#FAFAFA"
+      stroke-width="5"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M82 116 V92 A10 10 0 0 1 92 82 H116 Z"
+      fill="#FAFAFA"
+      stroke="#111111"
+      stroke-width="3"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M34 44 L54 60 L34 76"
+      fill="none"
+      stroke="#FAFAFA"
+      stroke-width="8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <line
+      x1="62"
+      y1="76"
+      x2="82"
+      y2="76"
+      stroke="#FAFAFA"
+      stroke-width="8"
+      stroke-linecap="round"
+    />
+  </g>
+  <text
+    x="106"
+    y="56"
+    fill="#FAFAFA"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="38"
+    font-weight="700"
+    letter-spacing="-1"
+  >FigBot</text>
+  <text
+    x="108"
+    y="76"
+    fill="#A1A1AA"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="13"
+    letter-spacing="0.4"
+  >LOCAL-FIRST STICKER STUDIO</text>
+</svg>

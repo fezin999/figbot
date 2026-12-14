@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="FigBot — Turn your WhatsApp self-chat into a sticker studio.">
+  <!-- Background -->
+  <rect width="1280" height="640" fill="#0B0B0D" />
+  <!-- Subtle technical frame -->
+  <rect x="36" y="36" width="1208" height="568" rx="20" fill="none" stroke="#232329" stroke-width="2" />
+
+  <!-- Left Column: Brand Identity -->
+  <g transform="translate(88, 128)">
+    <!-- Logo mark -->
+    <g transform="scale(0.84)">
+      <path
+        d="M28 12 H100 A16 16 0 0 1 116 28 V82 L82 116 H28 A16 16 0 0 1 12 100 V28 A16 16 0 0 1 28 12 Z"
+        fill="#141418"
+        stroke="#FAFAFA"
+        stroke-width="4.5"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M82 116 V92 A10 10 0 0 1 92 82 H116 Z"
+        fill="#FAFAFA"
+        stroke="#141418"
+        stroke-width="3"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M34 44 L54 60 L34 76"
+        fill="none"
+        stroke="#FAFAFA"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <line x1="62" y1="76" x2="82" y2="76" stroke="#FAFAFA" stroke-width="8" stroke-linecap="round" />
+    </g>
+
+    <text
+      x="0"
+      y="196"
+      fill="#FAFAFA"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="72"
+      font-weight="700"
+      letter-spacing="-2"
+    >FigBot</text>
+
+    <text
+      x="0"
+      y="252"
+      fill="#D4D4D8"
+      font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+      font-size="28"
+      font-weight="500"
+    >Turn your WhatsApp self-chat</text>
+    <text
+      x="0"
+      y="290"
+      fill="#D4D4D8"
+      font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+      font-size="28"
+      font-weight="500"
+    >into a sticker studio.</text>
+
+    <!-- Minimal metadata strip -->
+    <line x1="0" y1="334" x2="420" y2="334" stroke="#27272A" stroke-width="1.5" />
+    <text
+      x="0"
+      y="372"
+      fill="#8E8E98"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="18"
+    >LOCAL-FIRST  ·  SELF-CHAT ONLY  ·  TUI  ·  MIT</text>
+  </g>
+
+  <!-- Right Column: Minimal Terminal Representation -->
+  <g transform="translate(672, 118)">
+    <rect width="520" height="404" rx="14" fill="#121216" stroke="#2E2E36" stroke-width="2" />
+    <!-- Terminal title bar -->
+    <line x1="0" y1="42" x2="520" y2="42" stroke="#27272A" stroke-width="1.5" />
+    <circle cx="24" cy="21" r="5" fill="#3F3F46" />
+    <circle cx="42" cy="21" r="5" fill="#3F3F46" />
+    <circle cx="60" cy="21" r="5" fill="#3F3F46" />
+    <text
+      x="260"
+      y="26"
+      text-anchor="middle"
+      fill="#71717A"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+      font-size="14"
+    >figbot</text>
+
+    <!-- Minimal TUI body -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+      <text x="28" y="80" fill="#FAFAFA" font-size="16" font-weight="700">FIGBOT</text>
+      <text x="100" y="80" fill="#71717A" font-size="16">Painel</text>
+      <text x="492" y="80" text-anchor="end" fill="#71717A" font-size="15">v1.0.0</text>
+      <line x1="28" y1="96" x2="492" y2="96" stroke="#27272A" stroke-width="1" />
+
+      <circle cx="34" cy="124" r="5" fill="#FAFAFA" />
+      <text x="48" y="129" fill="#FAFAFA" font-size="15">CONNECTED · ATIVO</text>
+      <text x="28" y="156" fill="#71717A" font-size="14">Self-chat only · ••••0000</text>
+      <line x1="28" y1="176" x2="492" y2="176" stroke="#27272A" stroke-width="1" />
+
+      <!-- Commands preview -->
+      <text x="28" y="212" fill="#A1A1AA" font-size="14">COMMANDS</text>
+      <text x="28" y="242" fill="#FAFAFA" font-size="15">!fig</text>
+      <text x="158" y="242" fill="#8E8E98" font-size="14">512x512 transparent WebP</text>
+      <text x="28" y="270" fill="#FAFAFA" font-size="15">!fig crop</text>
+      <text x="158" y="270" fill="#8E8E98" font-size="14">centered square crop</text>
+      <text x="28" y="298" fill="#FAFAFA" font-size="15">!fig gif</text>
+      <text x="158" y="298" fill="#8E8E98" font-size="14">looping animated WebP</text>
+      <text x="28" y="326" fill="#FAFAFA" font-size="15">!fig rm</text>
+      <text x="158" y="326" fill="#8E8E98" font-size="14">local CPU background removal</text>
+
+      <line x1="28" y1="352" x2="492" y2="352" stroke="#27272A" stroke-width="1" />
+      <text x="28" y="380" fill="#71717A" font-size="13">↑↓ Navigate · Enter Select · P Pause · Q Quit</text>
+    </g>
+  </g>
+</svg>
