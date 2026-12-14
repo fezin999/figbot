@@ -34,6 +34,10 @@ No browser automation, no third-party sticker APIs, no cloud backend, and no acc
 
 > **Visual demo:** Sanitized terminal captures and recording guidelines are tracked in [assets/screenshots/README.md](assets/screenshots/README.md).
 
+
+https://github.com/user-attachments/assets/610a8a81-b2e6-4b74-a637-fdf8284f160e
+
+
 ## Features
 
 - **Strict self-chat isolation:** `SelfChatGuard` authorizes only messages from your own account (`fromMe === true`) sent to your own verified PN/LID self-chat. Groups, contacts, channels, communities, broadcasts, status updates, edits, and view-once media are discarded before reading content or downloading media.
